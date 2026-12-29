@@ -75,7 +75,9 @@ def main():
       data={"chat_id": CHANNEL_ID, "text": text, "parse_mode": "HTML"},
       timeout=15,
   )
-  resp.raise_for_status()
+  if not resp.ok:
+  print("TELEGRAM_ERROR:", resp.text)
+resp.raise_for_status()
 
 
 if __name__ == "__main__":
