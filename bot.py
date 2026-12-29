@@ -76,8 +76,8 @@ def main():
       timeout=15,
   )
   if not resp.ok:
-  print("TELEGRAM_ERROR:", resp.text)
-resp.raise_for_status()
+      print("TELEGRAM_ERROR:", resp.text)
+  resp.raise_for_status()
 
 
 if __name__ == "__main__":
